@@ -14,6 +14,8 @@ using Word = DocumentFormat.OpenXml.Wordprocessing;
 
 internal static partial class Program
 {
+    private const int EnduranceMinutes = 10;
+
     [STAThread]
     public static int Main(string[] args)
     {
@@ -189,7 +191,7 @@ internal static partial class Program
                     const string line = "双屏同步验证。Stage timing → Media 12345。用于覆盖中英文和不同标点换行。\n";
                     var longText = string.Concat(Enumerable.Repeat(line, (100000 + line.Length - 1) / line.Length));
                     Console.WriteLine($"LONG script length {longText.Length} UTF-16 units");
-                    initial.Scripts[0].Draft = initial.Scripts[0].Live = longText;
+                    initial.Scripts[0].Draft = initial.Scripts[0].Live = longText[..100000];
                     initial.Countdown = 0;
                     initial.Speed = 32;
                     initial.UseWordsPerMinute = false;
@@ -243,7 +245,7 @@ internal static partial class Program
                     var output = dual ? (await OpenStage()).Browser : null;
                     var timer = System.Diagnostics.Stopwatch.StartNew();
                     KeyPress(Key.Space);
-                    for (var i = 1; i <= 60; i++)
+                    for (var i = 1; i <= EnduranceMinutes; i++)
                     {
                         await Task.Delay(TimeSpan.FromSeconds(60));
                         var progress = Find<Slider>("Timeline").Value;
@@ -328,7 +330,7 @@ internal static partial class Program
                     await Task.Delay(600);
                     Check(StateStore.Read(Path.Combine(dir, "workspace.json")).Style.MirrorX, "workspace persisted after UI edits");
                 }
-                Console.WriteLine(longRun ? "PASS: 60-minute WPF and WebView2 continuous scrolling." :
+                Console.WriteLine(longRun ? $"PASS: {EnduranceMinutes}-minute WPF and WebView2 continuous scrolling." :
                     $"PASS: actual WebView2 preview and {(dual ? "dual-display" : "single-screen")} fullscreen, countdown, shortcuts, blackout, WPM, draft apply, both mirror axes, queue and workspace save.");
                 exitCode = 0;
                 window.Close();

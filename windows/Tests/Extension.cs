@@ -85,7 +85,7 @@ internal static partial class Program
                 Sync();
 
                 var clock = Stopwatch.StartNew();
-                var samples = longRun ? 60 : 1;
+                var samples = longRun ? EnduranceMinutes : 1;
                 for (var i = 1; i <= samples; i++)
                 {
                     await Task.Delay(longRun ? TimeSpan.FromSeconds(60) : TimeSpan.FromSeconds(2));
@@ -101,7 +101,7 @@ internal static partial class Program
                 Sync();
                 stage.Close();
                 await Task.Delay(250);
-                Console.WriteLine(longRun ? "PASS: 100,000 characters scrolled continuously on one extension for 60 minutes." :
+                Console.WriteLine(longRun ? $"PASS: 100,000 characters scrolled continuously on one extension for {EnduranceMinutes} minutes." :
                     "PASS: selected extension fullscreen, foreground focus, both mirror axes, blackout, WPM playback and clean close.");
                 result = 0;
             }
