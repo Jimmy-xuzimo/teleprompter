@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark">
+  <meta name="description" content="适合口播、直播和演讲的开源扩展屏提词器。Windows 11 和浏览器均可使用，稿件保存在本机。">
+  <title>扩展屏提词器 · Windows 与 Web</title>
+  <link rel="icon" href="./assets/icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <div class="shell">
+    <header class="top">
+      <a class="brand" href="./" aria-label="扩展屏提词器首页"><img src="./assets/icon.svg" alt="" width="34" height="34">扩展屏提词器</a>
+      <nav aria-label="项目导航">
+        <a href="#setup">使用指南</a>
+        <a href="https://github.com/Jimmy-xuzimo/teleprompter">GitHub ↗</a>
+      </nav>
+    </header>
+    <main>
+      <section class="hero" aria-labelledby="title">
+        <div class="intro">
+          <p class="kicker">Windows / Web · 开源提词器</p>
+          <h1 id="title">扩展屏提词器</h1>
+          <p class="description">在主屏掌控每一句。把提词窗口放到扩展屏，调整字速、排版和镜像，从口播排练到现场播放。</p>
+          <div class="actions">
+            <a class="button primary" href="https://github.com/Jimmy-xuzimo/teleprompter/releases/download/v1.0.0/Teleprompter-1.0.0-win-x64-setup.exe">下载 Windows 安装版 <span aria-hidden="true">↓</span></a>
+            <a class="button secondary" href="./app/">打开网页版 <span aria-hidden="true">↗</span></a>
+          </div>
+          <p class="version"><a href="https://github.com/Jimmy-xuzimo/teleprompter/releases/tag/v1.0.0">v1.0.0</a><span aria-hidden="true">·</span>Windows 11 x64<span aria-hidden="true">·</span><a href="https://github.com/Jimmy-xuzimo/teleprompter/releases/download/v1.0.0/Teleprompter-1.0.0-win-x64-portable.zip">便携版</a></p>
+        </div>
+        <figure class="demo">
+          <div class="control">
+            <div class="window-label"><span class="window-dot"></span>主控窗口</div>
+            <img src="./assets/controller.webp" alt="提词器主控界面显示示例稿、队列、提词预览、字速和排版控件" width="1380" height="900" fetchpriority="high">
+          </div>
+          <div class="output" aria-label="扩展屏示意">
+            <span class="output-label">扩展屏</span>
+            <div class="output-line dim">欢迎来到今天的录制</div>
+            <div class="output-line active">在这里说出你的故事</div>
+            <div class="output-line dim">下一段，从容开始</div>
+          </div>
+        </figure>
+      </section>
+      <section class="features" aria-label="提词器功能">
+        <article><h2>一块扩展屏</h2><p>提词窗口可独立全屏，主控保留预览和键盘控制。只有主屏时，也能直接排练。</p></article>
+        <article><h2>按你的节奏读</h2><p>用字／分钟设置速度，随时暂停、跳段或黑屏。字号、字距、行距和两个方向的镜像可独立调整。</p></article>
+        <article><h2>稿件留在设备上</h2><p>导入 TXT、DOCX、Markdown，整理队列和标记。导入在设备上处理，可下载工作区备份。</p></article>
+      </section>
+      <section id="setup" class="setup" aria-labelledby="setup-title">
+        <h2 id="setup-title">开始使用</h2>
+        <div class="setup-grid">
+          <article>
+            <h3>Windows 11 x64</h3>
+            <p>安装后从开始菜单打开。接上显示器，按 <kbd>Win + P</kbd> 选择「扩展」，然后在提词器里选中扩展屏。</p>
+            <p>安装包当前未签名。若系统缺少 WebView2，可<a href="https://developer.microsoft.com/microsoft-edge/webview2/#download-section">从 Microsoft 安装运行时</a>。</p>
+          </article>
+          <article>
+            <h3>桌面浏览器与平板</h3>
+            <p>桌面版点击「打开输出窗口」，把它拖到扩展屏，再点「全屏」。两个窗口使用同一浏览器及配置文件。</p>
+            <p>iPad 和 Android 平板可触控编辑、预览和播放。扩展桌面由设备、系统及浏览器提供。</p>
+          </article>
+        </div>
+      </section>
+    </main>
+    <footer><span>扩展屏提词器 · MIT 许可证</span><a href="https://github.com/Jimmy-xuzimo/teleprompter/issues">反馈问题 ↗</a></footer>
+  </div>
+</body>
+</html>
