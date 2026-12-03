@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" role="img" aria-label="Teleprompter">
+  <defs>
+    <linearGradient id="case" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#303742"/>
+      <stop offset="1" stop-color="#101419"/>
+    </linearGradient>
+    <linearGradient id="focus" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#ffd5a2"/>
+      <stop offset="1" stop-color="#f29b6b"/>
+    </linearGradient>
+  </defs>
+  <rect x="14" y="14" width="228" height="228" rx="56" fill="url(#case)"/>
+  <rect x="14" y="14" width="228" height="228" rx="56" fill="none" stroke="#47505b" stroke-width="3"/>
+  <path d="M54 77a18 18 0 0 1 18-18h112a18 18 0 0 1 18 18v101a18 18 0 0 1-18 18H72a18 18 0 0 1-18-18z" fill="#10151c" stroke="#697481" stroke-width="8"/>
+  <path d="M83 96h74m-74 64h66" fill="none" stroke="#a5b0bb" stroke-width="9" stroke-linecap="round"/>
+  <path d="M83 128h91" fill="none" stroke="url(#focus)" stroke-width="14" stroke-linecap="round"/>
+  <path d="m40 128 13-8v16z" fill="#ffd3a0"/>
+  <path d="m216 128-13-8v16z" fill="#ffd3a0"/>
+</svg>

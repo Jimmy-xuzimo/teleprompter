@@ -1,0 +1,17 @@
+[data-stage]{position:relative;isolation:isolate;overflow:hidden;background:#0b0d10;user-select:none;min-width:0;min-height:0}
+.surface-frame{position:absolute;left:50%;top:50%;overflow:hidden;transform-origin:center;background:#000}
+.reading-surface,.stage-black{position:absolute;inset:0}
+.stage-black{background:#000}
+.stage-clip{position:absolute;overflow:hidden}
+.stage-text{position:absolute;left:0;right:0;top:0;will-change:transform}
+.stage-text p{margin:0 0 var(--paragraph,0px);min-height:1lh;white-space:pre-wrap;overflow-wrap:anywhere;tab-size:4}
+.stage-text p:last-child{margin-bottom:0}
+.stage-highlight,.stage-dim-top,.stage-dim-bottom,.stage-guide{position:absolute;pointer-events:none}
+.stage-highlight,.stage-dim-top,.stage-dim-bottom{left:0;right:0}
+.stage-dim-top{top:0}.stage-dim-bottom{bottom:0}
+.stage-guide{display:flex;justify-content:space-between;align-items:center;height:0}
+.stage-guide i{width:0;height:0;border:9px solid transparent}
+.stage-guide i:first-child{border-left-color:var(--guide-color)}
+.stage-guide i:last-child{border-right-color:var(--guide-color)}
+.stage-countdown{position:absolute;inset:0;display:grid;place-items:center;background:#09090ac9;color:#fff;font:600 20vh "Segoe UI",sans-serif;font-variant-numeric:tabular-nums}
+[data-stage] [hidden]{display:none!important}

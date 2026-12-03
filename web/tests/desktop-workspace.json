@@ -1,0 +1,55 @@
+{
+  "version": 1,
+  "scripts": [
+    {
+      "id": "d7a99697-d72b-4c25-8004-b3262df03d98",
+      "title": "\u6269\u5C55\u5C4F\u6392\u7EC3\u793A\u4F8B",
+      "draft": "\u6B22\u8FCE\u4F7F\u7528\u6269\u5C55\u5C4F\u63D0\u8BCD\u5668\u3002\n\n\u8FD9\u91CC\u662F\u53EF\u4EE5\u7ACB\u5373\u6392\u7EC3\u7684\u793A\u4F8B\u7A3F\u3002\u6309\u7A7A\u683C\u952E\u5F00\u59CB\u6216\u6682\u505C\uFF0C\u6309\u4E0A\u3001\u4E0B\u65B9\u5411\u952E\u79FB\u52A8\u4E00\u884C\u3002\n\n\u8FDE\u63A5\u526F\u5C4F\u540E\uFF0C\u9009\u62E9\u8F93\u51FA\u5C4F\uFF0C\u518D\u6253\u5F00\u5168\u5C4F\u8F93\u51FA\u3002\u955C\u50CF\u8BBE\u7F6E\u53EF\u4EE5\u5728\u53F3\u4FA7\u5B9E\u65F6\u9884\u89C8\u3002\n\nThe quick brown fox jumps over the lazy dog.\n0123456789\u3000\u2192\u3000\u2190\n\n\u6F14\u51FA\u524D\uFF0C\u8BF7\u786E\u8BA4\u9605\u8BFB\u4F4D\u7F6E\u3001\u6EDA\u52A8\u901F\u5EA6\u548C\u955C\u50CF\u65B9\u5411\u3002",
+      "live": "\u6B22\u8FCE\u4F7F\u7528\u6269\u5C55\u5C4F\u63D0\u8BCD\u5668\u3002\n\n\u8FD9\u91CC\u662F\u53EF\u4EE5\u7ACB\u5373\u6392\u7EC3\u7684\u793A\u4F8B\u7A3F\u3002\u6309\u7A7A\u683C\u952E\u5F00\u59CB\u6216\u6682\u505C\uFF0C\u6309\u4E0A\u3001\u4E0B\u65B9\u5411\u952E\u79FB\u52A8\u4E00\u884C\u3002\n\n\u8FDE\u63A5\u526F\u5C4F\u540E\uFF0C\u9009\u62E9\u8F93\u51FA\u5C4F\uFF0C\u518D\u6253\u5F00\u5168\u5C4F\u8F93\u51FA\u3002\u955C\u50CF\u8BBE\u7F6E\u53EF\u4EE5\u5728\u53F3\u4FA7\u5B9E\u65F6\u9884\u89C8\u3002\n\nThe quick brown fox jumps over the lazy dog.\n0123456789\u3000\u2192\u3000\u2190\n\n\u6F14\u51FA\u524D\uFF0C\u8BF7\u786E\u8BA4\u9605\u8BFB\u4F4D\u7F6E\u3001\u6EDA\u52A8\u901F\u5EA6\u548C\u955C\u50CF\u65B9\u5411\u3002",
+      "markers": [],
+      "liveMarkers": [],
+      "position": {
+        "offset": 0,
+        "fraction": 0
+      }
+    }
+  ],
+  "queue": [],
+  "selected": "d7a99697-d72b-4c25-8004-b3262df03d98",
+  "style": {
+    "font": "Microsoft YaHei",
+    "size": 72,
+    "weight": "500",
+    "line": 1.52,
+    "letter": 0,
+    "paragraph": 22,
+    "align": "left",
+    "foreground": "#F8F7F3",
+    "background": "#121315",
+    "top": 5,
+    "bottom": 5,
+    "left": 8,
+    "right": 8,
+    "width": 90,
+    "mirrorX": false,
+    "mirrorY": false,
+    "guide": true,
+    "highlight": true,
+    "dim": true,
+    "guidePosition": 39,
+    "focusHeight": 18,
+    "guideOpacity": 85,
+    "highlightOpacity": 6,
+    "dimOpacity": 32,
+    "guideColor": "#F4A86A"
+  },
+  "presets": [],
+  "keys": {},
+  "display": null,
+  "speed": 64,
+  "useWordsPerMinute": true,
+  "wordsPerMinute": 180,
+  "countdown": 3,
+  "manual": false,
+  "straightPreview": false
+}

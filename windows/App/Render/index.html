@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; font-src 'none'; connect-src 'none'; base-uri 'none'; form-action 'none'">
+  <title>提词输出</title>
+  <link rel="stylesheet" href="stage.css">
+  <script src="stage.js" defer></script>
+</head>
+<body>
+  <main id="frame" aria-label="提词区域">
+    <div id="surface">
+      <div id="clip"><div id="text"></div></div>
+      <div id="highlight"></div>
+      <div id="dim-top"></div>
+      <div id="dim-bottom"></div>
+      <div id="guide"><span></span><span></span></div>
+    </div>
+    <div id="countdown" hidden></div>
+    <div id="black"></div>
+  </main>
+</body>
+</html>

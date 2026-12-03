@@ -1,0 +1,17 @@
+* { box-sizing: border-box; }
+html, body { margin: 0; height: 100%; overflow: hidden; background: #161719; }
+body { user-select: none; }
+#frame { position: absolute; left: 50%; top: 50%; overflow: hidden; transform-origin: center; background: #000; }
+#surface, #black { position: absolute; inset: 0; }
+#black { background: black; }
+#clip { position: absolute; overflow: hidden; }
+#text { position: absolute; left: 0; right: 0; top: 0; will-change: transform; }
+#text p { margin: 0; min-height: 1lh; white-space: pre-wrap; overflow-wrap: anywhere; }
+#highlight, #dim-top, #dim-bottom, #guide { position: absolute; pointer-events: none; }
+#highlight, #dim-top, #dim-bottom { left: 0; right: 0; }
+#guide { display: flex; justify-content: space-between; align-items: center; height: 0; }
+#guide span { width: 0; height: 0; border: 9px solid transparent; }
+#guide span:first-child { border-left-color: var(--guide-color); }
+#guide span:last-child { border-right-color: var(--guide-color); }
+#countdown { position: absolute; inset: 0; display: grid; place-items: center; background: #09090ac9; color: white; font: 600 20vh "Segoe UI", sans-serif; font-variant-numeric: tabular-nums; }
+[hidden] { display: none !important; }

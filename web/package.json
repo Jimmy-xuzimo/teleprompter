@@ -1,0 +1,7 @@
+{
+  "name":"teleprompter-web","version":"1.0.0","license":"MIT","private":true,"type":"module",
+  "scripts":{"dev":"vite","check":"tsc --noEmit","build":"tsc --noEmit && vite build","test":"node --test tests/unit.test.ts","test:e2e":"playwright test","preview":"vite preview"},
+  "engines":{"node":">=22.16"},
+  "dependencies":{"fflate":"^0.8.2","markdown-it":"^14.1.0","react":"^19.2.0","react-dom":"^19.2.0","saxes":"^6.0.0"},
+  "devDependencies":{"@playwright/test":"1.65.2","@types/markdown-it":"^14.1.2","@types/react":"^19.2.0","@types/react-dom":"^19.2.0","typescript":"~5.9.3","vite":"7.3.8"}
+}
